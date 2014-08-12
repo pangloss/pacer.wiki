@@ -1,11 +1,12 @@
-This wiki is the main source of documentation for **developers** working with Pacer, an embedded [JRuby] graph creation and traversal library.
+This wiki will be the main source of documentation for **developers** working with Pacer, an embedded [JRuby] graph creation and traversal library.
 
 ## Quick navigation
 
 | Overview           | Pacer               | Development               |
 |--------------------|---------------------|---------------------------|
-| [[What is Pacer?]] | [[Pacer-overview]]  | [[Create a project gem]]  |
-|                    |                     | [[Development workspace]] |
+| [[What is Pacer?]] | [[Pacer-overview]]  | [[Development workspace]] |
+|                    |                     | [[Create a project gem]]  |
+|                    |                     | [[Contributing]]          |
 
 
 ## Questions or need help?
