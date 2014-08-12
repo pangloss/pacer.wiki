@@ -1,4 +1,4 @@
-This wiki is the main source of documentation for **developers** working with Pacer, an embedded [[JRuby]] graph creation and traversal library.
+This wiki is the main source of documentation for **developers** working with Pacer, an embedded [JRuby] graph creation and traversal library.
 
 ## Quick navigation
 
