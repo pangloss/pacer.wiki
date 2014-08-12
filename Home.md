@@ -2,19 +2,19 @@ This wiki is the main source of documentation for **developers** working with Pa
 
 ## Quick navigation
 
-[[Pacer-overview]]
-
-| Overview                       | Pacer                        | Development               | REST API, Security, Data Modelling |
-|--------------------------------|------------------------------|---------------------------|------------------------------------|
-| [[Structuring an application]] | [[Pacer-overview]]           | [[Create a project gem]]  | The [XN Framework][xnlogic] by the authors of Pacer can massively accelerate your graph app development |
-|                                |                              | [[Development workspace]] |                                    |
+| Overview           | Pacer               | Development               |
+|--------------------|---------------------|---------------------------|
+| [[What is Pacer?]] | [[Pacer-overview]]  | [[Create a project gem]]  |
+|                    |                     | [[Development workspace]] |
 
 
 ## Questions or need help?
 
 Pacer has a [mailing list][ml], you are welcome to join or start a discussion!
 
-Check out our [XN Logic][xnlogic] for different ways of getting in touch, scheduling training or obtaining support or professional services.
+Check out our [XN Logic][xnlogic] for different ways of getting in touch, scheduling training or obtaining support or professional services. XN Logic
+has created an application framework built on top of Pacer that provides an excellent and extensive REST API with Security and powerful Data Modelling
+capabilities. It's a great way to go from prototype to production for business applications in a very short timeframe.
 
 [xnlogic]: http://xnlogic.com
 [neo4j]: http://www.neotechnology.com
