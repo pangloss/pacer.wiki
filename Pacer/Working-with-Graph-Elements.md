@@ -34,8 +34,7 @@ In the basic case, to create a plain vertex with no properties, the following wo
 vertex = graph.create_vertex
 ```
 
-You can also specify a custom ID[<sup>1</sup>], properties and/or [extensions] or when creating vertices. A part may also define default
-values which will also be set. All of the following are valid combinations:
+You can also specify a custom ID[<sup>1</sup>], properties and/or [extensions] or when creating vertices. All of the following are valid combinations:
 
 ```ruby
 graph.create_vertex 99
