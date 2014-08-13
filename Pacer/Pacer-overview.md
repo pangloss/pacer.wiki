@@ -62,7 +62,7 @@ of Pacer's built-in capabilities, but any blueprints compatibile graph can easil
 
 Pacer is built with plugins in mind. It is easy to extend Pacer's functionality in many different ways. For instance, the [pacer-xml] gem provides
 streaming XML parsing via Pacer routes. The [pacer-parallel] gem allows selected portions of routes to be run in parallel. The [pacer-bloomfilter] gem
-provides proof-of-concept bloom filtering to pacer routes.
+provides proof-of-concept bloom filtering to Pacer routes.
 
 [pacer-xml]: https://github.com/pangloss/pacer-xml
 [pacer-parallel]: https://github.com/pangloss/pacer-parallel
