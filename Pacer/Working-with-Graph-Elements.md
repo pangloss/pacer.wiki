@@ -78,15 +78,15 @@ lots_of_invitation_edges = friends.add_edges_to :invited_to, parties
 
 ### Working with graph element properties
 
-A map of elemeent properties are available via the `element.properties` method, or just the set property keys via `element.property_keys`
+A map of element properties are available via the `element.properties` method, or you can retrieve just the set of property keys via `element.property_keys`.
 
 You can get the value of any property with `element[:property_name]`, or set a property value with `element[:property_name] = "Value"`.
 
 ### Moving from a vertex
 
 There are two basic ways to get at the edges from a vertex. The first and most flexible and powerful way is to start a new route using `out_e` or
-`in_e` -- this is the most common. Alternatively, by sacrificing the power of routes, you can also get a very fast, raw iterator of the edges attached
-to the vertex using `out_edges` or `in_edges` -- this can be useful inside inner loops or business logic when [[lookaheads|Pacer-filters#lookaheads]]
+`in_e` - this is the most common. Alternatively, by sacrificing the power of routes, you can also get a very fast, raw iterator of the edges attached
+to the vertex using `out_edges` or `in_edges` - this can be useful inside inner loops or business logic when [[lookaheads|Pacer-filters#lookaheads]]
 don't work.
 
 #### Traversing to adjacent elements
@@ -151,7 +151,7 @@ edge.out_vertex(Person, Player)
 Each time you retrieve the same vertex from the graph, a new instance of that vertex will be created. If you are storing transient state on a vertex
 object, it will not be present on other instances of the object.
 
-Pacer will treat vertices or edges as equal if they have the same id and come from the same graph. They are not the same reference (identical) if
+Pacer will treat vertices or edges as equal if they have the same ID and come from the same graph. They are not the same reference (identical) if
 retrieved seperately.
 
 
