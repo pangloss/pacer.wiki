@@ -18,7 +18,7 @@ steps in a lazy route rather than execute immediately as they would by default. 
 Array, then it will produce a new Route in Pacer, but if it produces something else, then it works the same. Here's a quick guide to the more commonly
 used Enumerable methods:
 
-| Method | Produces a Route | Extended behaviour | Produce an Array |
+| Method | Produces a Route | Extended Behaviour | Produce an Array |
 |--------|------------------|---------------------------------|---|
 | `all?` |   | | <sub>n/a</sub> |
 | `any?` |   | | <sub>n/a</sub> |
@@ -94,7 +94,7 @@ See [`indices`](#indices) for details on index auto-selection.
 
 The **both** steps are interesting for exploring unknown graphs because they can traverse edges regardless of their direction. Their use in production
 is likely a sign of a data modelling problem though, because you should always know which direction your edges are pointing from your current position
-in the graph. These steps take the same argumens as their directional cousins.
+in the graph. These steps take the same arguments as their directional cousins.
 
 <a name="in-out" />
 #### When not to use the `out` and `in` methods
@@ -121,8 +121,7 @@ See [`indices`](#indices) for details on index auto-selection.
 When a traversal walks through the graph, Pacer can keep track of what it encounters on each step along the way. You can access that with the Paths
 Route.
 
-Paths are a powerful debugging tool, and also allow you to turn a traversal into `subgraph` export or output your query for external visualisation
-using a tool like [yEd]. 
+Paths are a powerful debugging tool, and also allow you to turn a traversal into a `subgraph` export or output your query for external visualisation using a tool like [yEd]. 
 
 [yEd]: http://www.yworks.com/en/products_yed_about.html
 
@@ -153,11 +152,11 @@ Usage:
 - `filter(property: value, other_property: x)` exact match multiple properties
 - `filter(property: Set[value1, value2])` Exact match on any one member of the set
 
-#### Filtering with abitrary code
+#### Filtering with arbitrary code
 
 This is the most powerful form of filtering, but at the expense of speed. Most operations are executed in pure Java and can skip Pacer's element
 wrapping steps. Because they are not skipped here, filtering large collections could be several times slower. For smaller collections the impact is
-neglegible, however.
+negligible, however.
 
 Usage:
 
@@ -168,12 +167,12 @@ Usage:
 Example:
 
 ```ruby
-graph.v.filter { |v| v[:name] == v[:name].reverse } # find palandromic names.
+graph.v.filter { |v| v[:name] == v[:name].reverse } # find palindromic names.
 ```
 
 ### The `where` statement
 
-With `where` you can produce more sophisticated conditions aganist an individual element. The where method uses JRuby's own parser for fast and
+With `where` you can produce more sophisticated conditions against an individual element. The where method uses JRuby's own parser for fast and
 robust parsing, but reinterprets the expressions in the where clause to build graph traversals instead of Ruby code. The where method only uses a
 subset of Ruby's syntax features, and any unsupported expression will raise an exception. No code may be executed through where statements, and they
 also can not be used to modify data (unlike SQL or Cypher).
@@ -205,7 +204,7 @@ true false nil [] {}  # boolean, nil, array, or hash constants
 
 ### The `lookahead` statement
 
-The lookahead is my favorite. Lookaheads allow you to filter based on the context of the node you are traversing, without including those contextual
+The lookahead is my favourite. Lookaheads allow you to filter based on the context of the node you are traversing, without including those contextual
 elements in the results of your traversal.
 
 Usage:
@@ -354,7 +353,7 @@ through even a few very high-degree elements which can explode the number of ele
 
 ### Sorting a `section` with `sort_section`
 
-When querying a very large data set, most times the data may be sorted structurally without requireing all data to be loaded before being sorted.
+When querying a very large data set, most times the data may be sorted structurally without requiring all data to be loaded before being sorted.
 Pacer facilitates that with `sort_section`.
 
 Usage:
@@ -473,8 +472,7 @@ Usage:
 
 ### Custom `loop` / `while` logic
 
-The previously described [all] and [deepest] traversals are just wrappers over this. When those simple patterns aren't quite what you need, this wil
-give you maximum flexibility.
+The previously described [all] and [deepest] traversals are just wrappers over this. When those simple patterns aren't quite what you need, this will give you maximum flexibility.
 
 Unlike most steps, a custom loop requires 2 blocks. The traversal logic for how to perform each repeating step is given to `loop`. The control logic
 that determines what to do with each element after it is produced by the traversal logic and before it is fed back into it is given to `while`.
