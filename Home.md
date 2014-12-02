@@ -1,12 +1,27 @@
-This wiki will be the main source of documentation for **developers** working with Pacer, an embedded [JRuby] graph creation and traversal library.
+Pacer is a JRuby library that enables very expressive graph traversals.
+
+It currently supports all of the major graph databases including [OrientDB](http://orientdb.com), [Neo4j](http://neo4j.org)
+and [Dex](http://www.sparsity-technologies.com/dex) thanks to the
+[Tinkerpop](http://tinkerpop.com) graphdb stack. Plus there's a very
+convenient in-memory graph called [TinkerGraph](https://github.com/tinkerpop/blueprints/wiki/TinkerGraph) which is part of
+[Blueprints](http://blueprints.tinkerpop.com).
+
+
+Pacer allows you to create, modify and traverse graphs using very fast
+and memory efficient stream processing thanks to the very cool
+[Pipes](http://pipes.tinkerpop.com) library. That also means that almost
+all processing is done in pure Java, so when it comes the usual Ruby
+expressiveness vs. speed problem, you can have your cake and eat it too,
+it's very fast!
+
+This wiki will be the main source of documentation for **developers** working with Pacer.
 
 ## Quick navigation
 
-| Overview           | Pacer               | Development               |
-|--------------------|---------------------|---------------------------|
-| [[What is Pacer?]] | [[Pacer-overview]]  | [[Development workspace]] |
-|                    |                     | [[Create a project gem]]  |
-|                    |                     | [[Contributing]]          |
+| Overview           |  Development               |
+|--------------------|----------------------------|
+| [[Getting Started]]| [[Supported Graph Databases]] |
+| [[Fundamentals]]   | [[Contributing]]          |
 
 
 ## Questions or need help?
