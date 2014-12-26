@@ -21,7 +21,7 @@ Let's jump right into it, and see an example.
 
 Create a basic data set that will be used in this example.
 
-```
+```ruby
 require 'Pacer'
 
 g = Pacer.tg()
@@ -44,7 +44,7 @@ lax.add_edges_to(:flies_to, sfo, {airline: 'American Airlines'})
 Since our vertices represent airports, we will extend them with an `Airport` module.     
 Save the following code in a file called `example.rb` 
 
-```
+```ruby
 module Example
 
 	module Airport
@@ -75,7 +75,7 @@ end
 
 Let's see how we can use the `Example::Airport` extension.
 
-```
+```ruby
 irb(main):207:0> load('path/to/example.rb')
 
 irb(main):209:0> g.v()
@@ -101,7 +101,7 @@ In the example above, we extended the functionality of vertices by
 
 In the next example, we will extend the functionality of routes (i.e. collections) of vertices.
 
-```
+```ruby
 irb(main):213:0> g.v(Example::Airport, {code: 'LGA'}).departures()
 #<E[5]:1-flies_to-3> #<E[4]:1-flies_to-0>
 Total: 2
@@ -129,7 +129,7 @@ What if our graph contains vertices that do not represent airports?
 When we ask for vertices wrapped in the `Example::Airport` extension, we want to get only vertices that actually represent airports.
 
 We can achieve that by defining the `route_conditions` method in the `Example::Airport` module, as follows:
-```
+```ruby
 def self.route_conditions(graph)
     {type: 'airport'}
 end
@@ -139,7 +139,7 @@ This method tells Pacer that, only elements whose `type` property is `airport` c
 
 Let's see it in action.
 
-```
+```ruby
 irb(main):237:0> g.v(Example::Airport)
 #<V[3] YYZ, Toronto>       #<V[2] SFO, San Francisco> #<V[1] LGA, New York>      #<V[0] LAX, Los Angeles>  
 Total: 4
@@ -164,7 +164,7 @@ Total: 5
 
 Similarly to the way we extend vertices, we can also extend edges.     
 Let's update `example.rb` to contain the following code:
-```
+```ruby
 module Example
 
 	module Airport
@@ -228,7 +228,7 @@ end
 
 Let's see it in action.
 
-```
+```ruby
 irb(main):248:0> load('path/to/example.rb')
 
 irb(main):249:0> g.e(Example::Flight)
@@ -242,7 +242,7 @@ Total: 6
 
 The following example emphasizes the difference between an individual element (vertex or edge), and a route (a collections of elements).
 
-```
+```ruby
 irb(main):254:0> g.e(Example::Flight, {airline: 'Delta'}).from
 NoMethodError: #<E[7]:Delta flight from LAX to YYZ> #<E[4]:Delta flight from LGA to LAX>
 Total: 2
@@ -256,7 +256,7 @@ We have only defined the `from` method for individual edges, not for routes of e
 Therefore, the first command above resulted in an error.
 
 Let's change that and add the following code to the `Example::Flight` module:
-```
+```ruby
 module Route
 
     def from
@@ -272,7 +272,7 @@ end
 
 Reload the code in the IRB, and give it a try.
 
-```
+```ruby
 irb(main):031:0> g.e(Example::Flight, {airline: 'Delta'}).from.uniq
 #<V[0] LAX, Los Angeles> #<V[1] LGA, New York>   
 Total: 2
@@ -296,7 +296,7 @@ of complex graph algorithms.
 
 Let's see an example. We will define the following method in `Example::Airport::Route` module:
 
-```
+```ruby
 def reachable_airports(max_hops)
     self.loop { |r| r.departures.to }.while { |e, depth, path| if depth <= max_hops; :emit_and_loop; end }.uniq
 end
@@ -305,7 +305,7 @@ end
 The method above returns airports that are reachable by taking at most `max_hops` flights.     
 Although the implementation is slightly complex, once we have implemented the method, we never have to think about it again.
 
-```
+```ruby
 irb(main):277:0> g.v(Example::Airport, {code: 'LGA'}).reachable_airports(0)
 #<V[1] LGA, New York>
 Total: 1
@@ -329,7 +329,7 @@ Instead, we use a vocabulary that is specific to our domain, and ask for reachab
 
 We can wrap a graph element with multiple extensions.     
 To see an example, let's create the following extension in our `Example` module:
-```
+```ruby
 module A
 
     # Only elements whose `code` property is either `LGA` or `LAX` can be wrapped with this extension
@@ -346,7 +346,7 @@ end
 ```
 
 Now, let's use our extension, `A`, in the IRB:
-```
+```ruby
 irb(main):100:0> g.v(Example::A,Example::Airport)
 #<V[1] LGA, New York>    #<V[0] LAX, Los Angeles>
 Total: 2
@@ -374,7 +374,7 @@ This is a good place to stop, summarize and add a few notes:
 
 Here is the full source code for all of the above examples.
 
-```
+```ruby
 module Example
 
 
