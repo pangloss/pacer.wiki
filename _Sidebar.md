@@ -3,8 +3,9 @@
 - [Overview](Pacer-overview)
 - [[Quick Start]]
 - [[Fundamentals]]
-- [[Working with Graph Elements]]
-- [[Graph Traversals with Pacer Routes]]
-- [[Mutating a Graph]]
+  - [[Mutating a Graph]]
+  - [Elements](Working-with-Graph-Elements)
+  - [Routes](Graph-Traversals-with-Pacer-Routes)
+  - [Extensions](Pacer-extensions)
 - [[Pacer Indices]]
 - [[Contributing]]
