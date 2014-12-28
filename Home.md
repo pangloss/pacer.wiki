@@ -14,7 +14,7 @@ all processing is done in pure Java, so when it comes the usual Ruby
 expressiveness vs. speed problem, you can have your cake and eat it too,
 it's very fast!
 
-This wiki will be the main source of documentation for **developers** working with Pacer.
+This wiki is the main source of documentation for **developers** working with Pacer.
 
 ## Quick navigation
 
@@ -26,11 +26,20 @@ This wiki will be the main source of documentation for **developers** working wi
 
 ## Questions or need help?
 
-Pacer has a [mailing list][ml], you are welcome to join or start a discussion!
+[xnlogic] makes a graph database application framework built with Pacer technology.      
+If you think a graph database is appropriate for your problem space, the team at XN can provide you the help you need. The XN framework has extremely powerful data modelling capabilities, tight security and
+allows you to deliver an incredible domain-specific API to your data with ease.
 
-Check out our site at [XN Logic][xnlogic] for different ways of getting in touch, scheduling training or obtaining support or professional services. XN Logic
-has created an application framework built on top of Pacer that provides an excellent and extensive REST API with Security and powerful Data Modelling
-capabilities. It's a great way to go from prototype to production for business applications in a very short timeframe.
+Pacer also has a [mailing list] where you can go for community support to get you past whatever problems you encounter.
+
+[mailing list]: https://groups.google.com/forum/?hl=en#!forum/pacer-users
+
+Finally, there are great meetup groups like [GraphTO] in Toronto which meets periodically, and conferences like [GraphConnect], held in San Francisco
+and other American cities.
+
+[GraphConnect]: http://www.graphconnect.com/
+[GraphTO]: http://www.meetup.com/graphTO/
+
 
 [xnlogic]: http://xnlogic.com
 [neo4j]: http://www.neotechnology.com
