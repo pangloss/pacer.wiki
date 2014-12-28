@@ -1,6 +1,5 @@
 [**Pacer**](Home)
 
-- [Overview](Pacer-overview)
 - [[Quick Start]]
 - [[Fundamentals]]
   - [[Mutating a Graph]]
@@ -8,4 +7,5 @@
   - [Routes](Graph-Traversals-with-Pacer-Routes)
   - [Extensions](Pacer-extensions)
 - [[Pacer Indices]]
+- [[Supported Graph Databases]]
 - [[Contributing]]
