@@ -20,7 +20,7 @@ This wiki will be the main source of documentation for **developers** working wi
 
 | Overview           |  Development               |
 |--------------------|----------------------------|
-| [[Getting Started]]| [[Supported Graph Databases]] |
+| [[Quick Start]]| [[Supported Graph Databases]] |
 | [[Fundamentals]]   | [[Contributing]]          |
 
 
