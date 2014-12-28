@@ -86,19 +86,19 @@ You can get the value of any property with `element[:property_name]`, or set a p
 
 There are two basic ways to get at the edges from a vertex. The first and most flexible and powerful way is to start a new route using `out_e` or
 `in_e` - this is the most common. Alternatively, by sacrificing the power of routes, you can also get a very fast, raw iterator of the edges attached
-to the vertex using `out_edges` or `in_edges` - this can be useful inside inner loops or business logic when [[lookaheads|Pacer-filters#lookaheads]]
+to the vertex using `out_edges` or `in_edges` - this can be useful inside inner loops or business logic when [[lookaheads|Graph-Traversals-with-Pacer-Routes#the-lookahead-statement]]
 don't work.
 
 #### Traversing to adjacent elements
 
 You can use `out_e`, `in_e`, and `both_e` to start a traversal from a vertex to a collection of edges. You can also 'jump over' adjacent edges
 directly to the vertices they are connected to using `out`, `in`, and `both`. All of these methods work exactly the same way as
-described in [[Basic routes]].
+described in [[Basic routes|Graph-Traversals-with-Pacer-Routes#graph-traversal]].
 
 #### Using edge iterators
 
 Edge iterators are occasionally useful, though most times you want to use the traversal methods above. `out_edges`, `in_edges`, and `both_edges` work
-the same except for [[edge direction|Pacer-edge-direction]].
+the same except for [[edge direction|Graph-Traversals-with-Pacer-Routes#basic-steps-stepping-onto-a-collection-of-edges]].
 
 ```ruby
 vertex.out_edges(*edge_labels_or_extensions)
