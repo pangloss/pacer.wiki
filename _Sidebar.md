@@ -4,7 +4,7 @@
 - [[Fundamentals]]
   - [[Mutating a Graph]]
   - [Elements](Working-with-Graph-Elements)
-  - [Routes](Graph-Traversals-with-Pacer-Routes)
+  - [[Routes]]
   - [Extensions](Pacer-extensions)
 - [[Pacer Indices]]
 - [[Supported Graph Databases]]
