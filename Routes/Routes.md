@@ -56,7 +56,7 @@ vertices.out_e.in_v.in_e.out_v
 #### Filtering
 
 Both, vertex and edge, routes can be filtered based on properties value(s).
-In addition to that, edge routes can be filtered by the label of the edge.
+Edge routes can also be filtered by edge label.
 
 For example, we can define the following routes in a social network graph.
 ```ruby
