@@ -21,11 +21,11 @@ Let's define a route that finds all flights, with 1 connection, from NYC to LA:
  * Compose it with a route that finds all outgoing flights (i.e. out-edges) again.
  * Compose it with a route that finds all destination airports (i.e. in-vertices) in LA.
 
-
+<br /><br />
 
 ![Routes Example](img/Routes1.png)
 
-
+<br /><br />
 
 In Pacer, the code that creates (and executes) this route will look like this:
 ```ruby
