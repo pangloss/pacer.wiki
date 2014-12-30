@@ -14,9 +14,8 @@ A route is a collection of items that is composable, lazily-loaded and reusable:
 
 #### Example
 
-In order to find all flights, with 1 connection, from NYC to LA.
-You will define the following route:
- * A route that finds all airports (i.e. vertices) in NYC.
+Let's define a route that finds all flights, with 1 connection, from NYC to LA:
+ * Start with a route that finds all airports (i.e. vertices) in NYC.
  * Compose it with a route that finds all outgoing flights (i.e. out-edges).
  * Compose it with a route that finds all destination airports (i.e. in-vertices).
  * Compose it with a route that finds all outgoing flights (i.e. out-edges) again.
