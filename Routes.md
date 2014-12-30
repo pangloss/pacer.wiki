@@ -26,6 +26,51 @@ In Pacer, the code that creates (and executes) this route will look like this:
 g.v(city: 'NYC').out_e.in_v.out_e.in_v(city: 'LA').paths
 ```
 
+## The Basics
+
+#### Traversing
+
+The most commonly used routes in Pacer are 
+ * _Vertex routes_ that support the `out_e` and `in_e` methods.
+ * _Edge routes_ that support the `in_v` and `out_v` methods.
+
+The common usage patterns are:
+```ruby
+# Traversing the graph by following outgoing edges
+vertices.out_e.in_v
+```
+
+```ruby
+# Traversing the graph by following incoming edges
+vertices.in_e.out_v
+```
+
+```ruby
+# Traversing the graph in both directions
+vertices.out_e.in_v.in_e.out_v
+```
+
+
+#### Filtering
+
+Both, vertex and edge, routes can be filtered based on properties value(s).
+In addition to that, edge routes can be filtered by the label of the edge.
+
+For example, we can define the following routes in a social network graph.
+```ruby
+
+# Find users by name
+graph.v(type: 'user', name: 'Bob')
+
+# Find users that Bob follows
+graph.v(type: 'user', name: 'Bob').out_e(:follows).in_v(type: 'user')
+
+# Find followers of users that Bob follows
+graph.v(type: 'user', name: 'Bob').out_e(:follows).in_v(type: 'user').in_e(:follows).out_v(type: 'user')
+```
+
+
+
 ## Route Types
 
 The methods supported by a routes depend on the type of its items.
