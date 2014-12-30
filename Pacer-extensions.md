@@ -2,7 +2,7 @@ Pacer extensions are a powerful tool that allows developers to:
  * Process the graph using familiar object-oriented techniques.
  * Extend graph elements (i.e. vertices and edges) with domain-specific functionality.
 
-![Pacer Extensions](https://dl.dropboxusercontent.com/s/3nnnyxlytx5nd5q/Pacer_Stack.png)
+![Pacer Extensions](img/Extensions1.png)
 
 Let's see an example ...
 
