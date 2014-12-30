@@ -5,7 +5,7 @@ Pacer is all about graph traversals. To traverse the graph with Pacer, you creat
 
 ## What is a route?
 
-A route is a __collection__ of items that is __composable__, __lazily-loaded__ and __reusable__:
+A route is a __collection__ of items (e.g. vertices or edges) that is __composable__, __lazily-loaded__ and __reusable__:
 
  * Routes implement Ruby's [Enumerable](http://ruby-doc.org/core-1.9.3/Enumerable.html) module (with certain exceptions).
  * We define routes by composing them with one another.
