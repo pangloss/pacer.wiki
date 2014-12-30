@@ -23,7 +23,7 @@ Let's define a route that finds all flights, with 1 connection, from NYC to LA:
 
 In Pacer, the code that creates (and executes) this route will look like this:
 ```ruby
-g.v(city: 'NYC').out_e.in_v.out_e.in_v(city: 'LA')
+g.v(city: 'NYC').out_e.in_v.out_e.in_v(city: 'LA').paths
 ```
 
 ## Route Types
