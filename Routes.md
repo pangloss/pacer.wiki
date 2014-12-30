@@ -14,12 +14,8 @@ A route is a __collection__ of items that is __composable__, __lazily-loaded__ a
 
 #### Example
 
-Let's define a route that finds all flights, with 1 connection, from NYC to LA:
- * Start with a route that finds all airports (i.e. vertices) in NYC.
- * Compose it with a route that finds all outgoing flights (i.e. out-edges).
- * Compose it with a route that finds all destination airports (i.e. in-vertices).
- * Compose it with a route that finds all outgoing flights (i.e. out-edges) again.
- * Compose it with a route that finds all destination airports (i.e. in-vertices) in LA.
+Say we want to find all flights, with 1 connection, from NYC to LA.     
+In order to achieve that, we will define a route that looks like this:
 
 <br /><br />
 
