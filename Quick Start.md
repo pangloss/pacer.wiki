@@ -22,7 +22,7 @@ Let's create a fairly simple graph data set - Vertices represent airports,
 and edges represent flights offered from one airport to another.
 
 ```ruby
-require 'Pacer'
+require 'pacer'
 
 # Create an in-memory TinkerGraph
 g = Pacer.tg()
