@@ -1,5 +1,5 @@
 [**Home**](Home)
 
 - [[Routes]]
-  - [[Routes#the-basics]]
+  - [The Basics](Routes#the-basics)
   
