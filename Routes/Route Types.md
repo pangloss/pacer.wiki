@@ -16,8 +16,8 @@ You can see how these routes are defined [`here`](https://github.com/pangloss/pa
 
 | Method | Vertex Route | Edge Route | Mixed Route | Path Route | Array Route | String Route |
 | ------ | -----------  | ---------- | ----------- | ---------- | ----------- | ------------ |
-| `count` | x | x | x | x | x | x |
-| `subgraph` | x | x | x | x | | |
+| `count` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
+| `subgraph` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | | |
 
 ## Vertex Routes
 
