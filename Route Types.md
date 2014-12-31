@@ -9,7 +9,15 @@ Pacer defines different types of routes that support different methods:
 
 You can see how these routes are defined [`here`](https://github.com/pangloss/pacer/tree/master/lib/pacer/core) and [`here`](https://github.com/pangloss/pacer/tree/master/lib/pacer/core/graph).
 
+
 ----
+
+## Common Methods
+
+| Method | Vertex Route | Edge Route | Mixed Route | Path Route | Array Route | String Route |
+| ------ | -----------  | ---------- | ----------- | ---------- | ----------- | ------------ |
+| `count` | x | x | x | x | x | x |
+| `subgraph` | x | x | x | x | | |
 
 ## Vertex Routes
 
@@ -43,4 +51,8 @@ g.v.branch {|r| r.out_e.limit(1)} .branch {|r| r.limit(1) } .merge
 ```
 
 
+----
 
+<sub>
+Icon made by [Alessio Atzeni](http://www.alessioatzeni.com) from [www.flaticon.com](http://www.flaticon.com), licensed under [Creative Commons BY 3.0](http://creativecommons.org/licenses/by/3.0/).
+</sub>
