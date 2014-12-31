@@ -3,7 +3,7 @@ Pacer defines different types of routes that support different methods:
  * [Vertex](#vertex-routes)
  * [Edge](#edge-routes)
  * [Mixed](#mixed-routes) (vertices and/or edges)
- * Path (Array of alternating vertices and edges)
+ * [Path](path-routes) (Array of alternating vertices and edges)
  * Array
  * String
 
@@ -19,11 +19,13 @@ The following table lists methods that are supported by multiple route types.
 | Method | Vertex Route | Edge Route | Mixed Route | Path Route | Array Route | String Route |
 | ------ | -----------  | ---------- | ----------- | ---------- | ----------- | ------------ |
 | `count` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
+| `limit` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `empty?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `uniq` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `branch` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `edges_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `vertices_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
+| `paths` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `subgraph` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | | |
 
 ## Vertex Routes
@@ -56,6 +58,21 @@ For example, the following route will contain one vertex and one edge
 ```ruby
 g.v.branch {|r| r.out_e.limit(1)} .branch {|r| r.limit(1) } .merge
 ```
+
+## Path Routes
+
+When a traversal walks through the graph, Pacer can keep track of what it encounters on each step along the way (i.e. remember the paths).
+
+For example:
+```ruby
+g.v.out_e.in_v.limit(2).paths
+```
+The query above returns a route with 2 paths (because we limit the last route to 2 results).
+Each path is an array containing 3 elements: 
+ 1. A vertex, `x`.
+ 2. An edge from `x` to some vertex `y`. 
+ 3. The vertex `y`.
+
 
 
 ----
