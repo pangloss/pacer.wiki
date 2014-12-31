@@ -72,20 +72,3 @@ graph.v(type: 'user', name: 'Bob').out_e(:follows).in_v(type: 'user').in_e(:foll
 ```
 
 
-
-## Route Types
-
-The methods supported by a routes depend on the type of its items.
-Pacer defines the following commonly-used route types:
- * Vertex
- * Edge
- * Mixed (vertices and/or edges)
- * Path (Array of alternating vertices and edges)
- * Array
- * String
-
-You can see how these routes are defined [`here`](https://github.com/pangloss/pacer/tree/master/lib/pacer/core) and [`here`](https://github.com/pangloss/pacer/tree/master/lib/pacer/core/graph).
-
-
-
-
