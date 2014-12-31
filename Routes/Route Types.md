@@ -29,6 +29,7 @@ The following table lists methods that are supported by multiple route types.
 | `branch` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `edges_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `vertices_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
+| `mixed_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `paths` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `subgraph` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | | |
 
