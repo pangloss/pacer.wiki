@@ -14,7 +14,7 @@ For more details, see [[Mutating a Graph]] and [[Working with Graph Elements]].
 
 ## Routes
 
-A [route](Graph-Traversals-with-Pacer-Routes) is a composable, lazily-loaded collection of elements.
+A [route](Routes) is a composable, lazily-loaded collection of elements.
 
 ## Extensions
 
