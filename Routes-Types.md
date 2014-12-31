@@ -1,7 +1,7 @@
 When talking about the type of route, we mean the types of the route's items.     
 Pacer defines different types of routes that support different methods:
- * [#vertex-routes](Vertex)
- * [#edge-routes](Edge)
+ * [Vertex](#vertex-routes)
+ * [Edge](#edge-routes)
  * Mixed (vertices and/or edges)
  * Path (Array of alternating vertices and edges)
  * Array
