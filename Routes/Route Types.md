@@ -1,11 +1,14 @@
 When talking about the type of route, we mean the types of the route's items.     
 Pacer defines different types of routes that support different methods:
- * [Vertex](#vertex-routes)
- * [Edge](#edge-routes)
- * [Mixed](#mixed-routes) (vertices and/or edges)
- * [Path](path-routes) (Array of alternating vertices and edges)
- * Array
- * String
+ * [`:vertex`](#vertex-routes)
+ * [`:edge`](#edge-routes)
+ * [`:mixed`](#mixed-routes) (vertices and/or edges)
+ * [`:path`](path-routes) (Array of alternating vertices and edges)
+ * `:string` / `:object`
+ * `:array`
+ * `:hash`
+
+You can get the type of a route, by calling the `element_type` method, which returns a symbol.
 
 You can see how these routes are defined [`here`](https://github.com/pangloss/pacer/tree/master/lib/pacer/core) and [`here`](https://github.com/pangloss/pacer/tree/master/lib/pacer/core/graph).
 
