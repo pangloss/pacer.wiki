@@ -2,7 +2,7 @@ When talking about the type of route, we mean the types of the route's items.
 Pacer defines different types of routes that support different methods:
  * [Vertex](#vertex-routes)
  * [Edge](#edge-routes)
- * Mixed (vertices and/or edges)
+ * [Mixed](#mixed-routes) (vertices and/or edges)
  * Path (Array of alternating vertices and edges)
  * Array
  * String
@@ -15,12 +15,12 @@ You can see how these routes are defined [`here`](https://github.com/pangloss/pa
 
 | Method | Description |
 | ------ | ----------- |
-| `out_e` | Get an edge route containing all outgoing edges |
-| `in_e`  | Get an edge route containing all incoming edges |
-| `both_e`  | Get an edge route containing both incoming & outgoing edges |
-| `out` | Get a vertex route containing all outgoing neighbours. Equivalent to `out_e.in_v` |
-| `in`  | Get a vertex route containing all incoming neighbours. Equivalent to `in_e.out_v` |
-| `both`  | Get a vertex route containing all neighbours (incoming & outgoing). |
+| `out_e` | Return an edge route containing all outgoing edges from vertices in this route. |
+| `in_e`  | Return an edge route containing all incoming edges to vertices in this route.|
+| `both_e`  | Return an edge route containing all edges (incoming & outgoing) of vertices in this route. |
+| `out` | Return a vertex route containing all outgoing neighbours of vertices in this route. Equivalent to `out_e.in_v` |
+| `in`  | Return a vertex route containing all incoming neighbours of vertices in this route. Equivalent to `in_e.out_v` |
+| `both`  | Return a vertex route containing all neighbours (incoming & outgoing) of vertices in this route. |
 
 ## Edge Routes
 
@@ -28,10 +28,19 @@ _Terminology:_ We say that an edge goes from an `out_vertex` to an `in_vertex`.
 
 | Method | Description |
 | ------ | ----------- |
-| `out_v` | Get a vertex route containing all out vertices (i.e. "from vertices") |
-| `in_v`  | Get a vertex route containing all in vertices (i.e. "to vertices") |
-| `both_v`  | Get a vertex route containing both in & out vertices |
+| `out_v` | Return a vertex route containing all out vertices (i.e. "from vertices") of edges in this route. |
+| `in_v`  | Return a vertex route containing all in vertices (i.e. "to vertices") of edges in this route.|
+| `both_v`  | Return a vertex route containing all (in & out) vertices of edges in this route.|
+| `labels` | Return a string route containing all edge labels of edges in this route.|
 
+
+## Mixed Routes
+
+Mixed (i.e. vertices and edges) routes can be created by merging vertex and edge branches.     
+For example, the following route will contain one vertex and one edge
+```ruby
+g.v.branch {|r| r.out_e.limit(1)} .branch {|r| r.limit(1) } .merge
+```
 
 
 
