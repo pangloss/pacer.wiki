@@ -127,7 +127,7 @@ Paths are a powerful debugging tool, and also allow you to turn a traversal into
 
 Usage:
 
-The `paths` method takes no arguments, but does return a [[Paths Route]] which has several useful operations.
+The `paths` method takes no arguments, but does return a [Paths Route](Route-Types#path-routes) which has several useful operations.
 
 ## Filtering Traversals
 
@@ -551,4 +551,3 @@ Usage:
 ### `frequencies`
 
 Returns a map from distinct items in the route to the number of times they appear.
-
