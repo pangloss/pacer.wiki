@@ -2,8 +2,8 @@ Contributions to both Pacer and to this wiki are both very welcome.
 
 If you find a bug, please [report an issue here](https://github.com/pangloss/pacer/issues).
 
-If you are considering a contributing a new feature to Pacer, please start by creating an issue describing the feature you have in mind here or by
-starting a new thread in the [mailing list]. Features and feature ideas are welcome, but will only be accepted if they fit with the overall vision of
+If you are considering contributing a new feature to Pacer, please start by creating an issue describing the feature you have in mind, or by starting a new thread in the [mailing list].     
+Features and feature ideas are welcome, but will only be accepted if they fit with the overall vision of
 Pacer.
 
 ## Developing Locally
