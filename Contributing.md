@@ -18,7 +18,11 @@ In order to quickly test your changes in the IRB, run the following command (fro
 ```
 bundle exec irb -r pacer
 ```
-Notice that the IRB will start with `Pacer` already loaded (so there is no need to require it).
+Notice that the IRB will start with `Pacer` already loaded (so there is no need to require it).    
+If you make changes to the code, you can reload pacer with the following command:
+```ruby
+Pacer.reload!
+```
 
 In order to run the test suite on your local changes, use the following command:
 ```
