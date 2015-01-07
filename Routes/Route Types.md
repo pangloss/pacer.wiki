@@ -107,17 +107,23 @@ g.v.branch {|r| r.out_e.limit(1)} .branch {|r| r.limit(1) } .merge
 
 ## Path Routes
 
-When a traversal walks through the graph, Pacer can keep track of what it encounters on each step along the way (i.e. remember the paths).
+This route contains all paths that the traversal has gone through.
+Each path is an array of objects.    
 
-For example:
+_Note:_ Not all objects in a path are necessarily graph elements.
+For example, each path in the traversal `g.v.out_e.labels` is an array with
+3 objects - A vertex, an edge and a string.
+
+
+For example, with our [test data](Quick-Start#create-and-populate-a-graph), the following query
 ```ruby
 g.v.out_e.in_v.limit(2).paths
 ```
-The query above returns a route with 2 paths (because we limit the last route to 2 results).
-Each path is an array containing 3 elements: 
- 1. A vertex, `x`.
- 2. An edge from `x` to some vertex `y`. 
- 3. The vertex `y`.
+returns a route with the following two paths
+```
+[#<V[1]>, #<E[5]:1-flies_to-3>, #<V[3]>]
+[#<V[1]>, #<E[4]:1-flies_to-3>, #<V[3]>]
+```
 
 
 
