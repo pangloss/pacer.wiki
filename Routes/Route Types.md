@@ -43,16 +43,26 @@ The following tables list methods that are supported by multiple route types.
 | `offset(m)` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `at(i)` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 
+#### Predicates
+
+| Method | Vertex Route | Edge Route | Mixed Route | Path Route | Array Route | String Route |
+| ------ | -----------  | ---------- | ----------- | ---------- | ----------- | ------------ |
+| `empty?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
+| `edges_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
+| `vertices_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
+| `mixed_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
+
+
+
 #### Informative
 
 | Method | Vertex Route | Edge Route | Mixed Route | Path Route | Array Route | String Route |
 | ------ | -----------  | ---------- | ----------- | ---------- | ----------- | ------------ |
 | `count` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
-| `empty?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `element_type` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
-| `edges_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
-| `vertices_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
-| `mixed_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
+| `properties` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |  |  | |
+| `[:property_name]` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |  |  | |
+
 #### Other
 
 
