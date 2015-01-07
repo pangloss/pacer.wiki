@@ -22,7 +22,7 @@ The following tables list methods that are supported by multiple route types.
 #### Traversal
 
 | Method | Vertex Route | Edge Route | Mixed Route | Path Route | Array Route | String Route |
-| ------ | -----------  | ---------- | ----------- | ---------- | ----------- | ------------ |
+| ------ |:------------:|:----------:|:-----------:|:----------:|:-----------:|:------------:|
 | `out_e` | ![](img/checkmark.png) |  | ![](img/checkmark.png) |  |  |  |
 | `in_e` | ![](img/checkmark.png) |  | ![](img/checkmark.png) |  |  |  |
 | `both_e` | ![](img/checkmark.png) |  | ![](img/checkmark.png) |  |  |  |
@@ -37,7 +37,7 @@ The following tables list methods that are supported by multiple route types.
 #### Range
 
 | Method | Vertex Route | Edge Route | Mixed Route | Path Route | Array Route | String Route |
-| ------ | -----------  | ---------- | ----------- | ---------- | ----------- | ------------ |
+| ------ |:------------:|:----------:|:-----------:|:----------:|:-----------:|:------------:|
 | `range(a,b)` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `limit(n)` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `offset(m)` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
@@ -46,7 +46,7 @@ The following tables list methods that are supported by multiple route types.
 #### Predicates
 
 | Method | Vertex Route | Edge Route | Mixed Route | Path Route | Array Route | String Route |
-| ------ | -----------  | ---------- | ----------- | ---------- | ----------- | ------------ |
+| ------ |:------------:|:----------:|:-----------:|:----------:|:-----------:|:------------:|
 | `empty?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `edges_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `vertices_route?` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
@@ -57,7 +57,7 @@ The following tables list methods that are supported by multiple route types.
 #### Informative
 
 | Method | Vertex Route | Edge Route | Mixed Route | Path Route | Array Route | String Route |
-| ------ | -----------  | ---------- | ----------- | ---------- | ----------- | ------------ |
+| ------ |:------------:|:----------:|:-----------:|:----------:|:-----------:|:------------:|
 | `count` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `element_type` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `properties` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |  |  | |
@@ -67,7 +67,7 @@ The following tables list methods that are supported by multiple route types.
 
 
 | Method | Vertex Route | Edge Route | Mixed Route | Path Route | Array Route | String Route |
-| ------ | -----------  | ---------- | ----------- | ---------- | ----------- | ------------ |
+| ------ |:------------:|:----------:|:-----------:|:----------:|:-----------:|:------------:|
 | `uniq` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `branch` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
 | `paths` | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) | ![](img/checkmark.png) |
