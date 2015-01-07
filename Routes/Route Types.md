@@ -3,7 +3,7 @@ Pacer defines different types of routes that support different methods:
  * [`:vertex`](#vertex-routes)
  * [`:edge`](#edge-routes)
  * [`:mixed`](#mixed-routes) (vertices and/or edges)
- * [`:path`](path-routes) (Array of alternating vertices and edges)
+ * [`:path`](#path-routes) (Array of alternating vertices and edges)
  * `:string` / `:object`
  * `:array`
  * `:hash`
@@ -107,22 +107,21 @@ g.v.branch {|r| r.out_e.limit(1)} .branch {|r| r.limit(1) } .merge
 
 ## Path Routes
 
-This route contains all paths that the traversal has gone through.
-Each path is an array of objects.    
-
-_Note:_ Not all objects in a path are necessarily graph elements.
-For example, each path in the traversal `g.v.out_e.labels` is an array with
-3 objects - A vertex, an edge and a string.
-
-
-For example, with our [test data](Quick-Start#create-and-populate-a-graph), the following query
+This route contains paths through the graph, each path is an array of objects.    
+Notice that not all objects in a path are necessarily graph elements. For example, consider the following traversal:
 ```ruby
-g.v.out_e.in_v.limit(2).paths
+g.v.out_e.labels.paths
 ```
-returns a route with the following two paths
+Each path in this traversal is an array with 3 objects - A vertex, an edge and a string.
+
+For example, with our [test data](Quick-Start#create-and-populate-a-graph), the traversal above returns a route with the following paths:
 ```
-[#<V[1]>, #<E[5]:1-flies_to-3>, #<V[3]>]
-[#<V[1]>, #<E[4]:1-flies_to-3>, #<V[3]>]
+[#<V[1]>, #<E[5]:1-flies_to-3>, "flies_to"] 
+[#<V[1]>, #<E[4]:1-flies_to-3>, "flies_to"] 
+[#<V[1]>, #<E[3]:1-flies_to-4>, "flies_to"]
+[#<V[2]>, #<E[1]:2-flies_to-4>, "flies_to"] 
+[#<V[2]>, #<E[0]:2-flies_to-1>, "flies_to"] 
+[#<V[4]>, #<E[2]:4-flies_to-2>, "flies_to"]
 ```
 
 
