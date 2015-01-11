@@ -1,25 +1,6 @@
-Pacer is a JRuby library that enables very expressive graph traversals.
+Pacer is graph traversal library, written in [JRuby](http://jruby.org/).
 
-It currently supports all of the major graph databases including [OrientDB](http://orientdb.com), [Neo4j](http://neo4j.org)
-and [Dex](http://www.sparsity-technologies.com/dex) thanks to the
-[Tinkerpop](http://tinkerpop.com) graphdb stack. Plus there's a very
-convenient in-memory graph called [TinkerGraph](https://github.com/tinkerpop/blueprints/wiki/TinkerGraph) which is part of
-[Blueprints](http://blueprints.tinkerpop.com).
-
-
-Pacer allows you to create, modify and traverse graphs using very fast
-and memory efficient stream processing thanks to the very cool
-[Pipes](http://pipes.tinkerpop.com) library. That also means that almost
-all processing is done in pure Java, so when it comes the usual Ruby
-expressiveness vs. speed problem, you can have your cake and eat it too,
-it's very fast!
-
-This wiki is the main source of documentation for **developers** working with Pacer.
-
-## Pacer in 60 seconds
-
-Pacer is graph traversal library.     
-It defines traversals by chaining [Pipes](http://pipes.tinkerpop.com) together.
+ * Pacer defines traversals by chaining [Pipes](http://pipes.tinkerpop.com) together.
 
 <br />
 
@@ -27,7 +8,7 @@ It defines traversals by chaining [Pipes](http://pipes.tinkerpop.com) together.
 
 <br />
 
-Pacer introduces the notion of [Routes](Routes) to make it easier to work with chains of pipes.
+ * Pacer introduces the notion of [Routes](Routes) to make it easier to work with chains of pipes.
 
 <br />
 
@@ -35,7 +16,7 @@ Pacer introduces the notion of [Routes](Routes) to make it easier to work with c
 
 <br />
 
-Pacer allows you to extend graph elements with arbitrary functionality.
+ * Pacer allows you to extend graph elements with arbitrary functionality.
 
 <br />
 
@@ -43,7 +24,7 @@ Pacer allows you to extend graph elements with arbitrary functionality.
 
 <br />
 
-Pacer's flexible Extension model allows you to, effectively, extend the library with your own domain-specific language.
+ * Pacer's flexible Extension model allows you to, effectively, extend it with your own domain-specific language.
 
 ```ruby
 # Your graph queries will start looking like this ...
@@ -58,8 +39,22 @@ data_center.region('A').hard_drives.faulty
 home.directions_to('Queen & Spadina).count_traffic_lights
 ```
 
+## Highlights
+
+ * Enables very expressive graph traversals.
+ * Supports all of the major graph databases including [OrientDB](http://orientdb.com), [Neo4j](http://neo4j.org)
+and [Dex](http://www.sparsity-technologies.com/dex) thanks to the
+[Tinkerpop](http://tinkerpop.com) graphdb stack. 
+ * Comes with a very convenient in-memory graph called [TinkerGraph](https://github.com/tinkerpop/blueprints/wiki/TinkerGraph) which is part of
+[Blueprints](http://blueprints.tinkerpop.com).
+ * Traverses the graphs using very fast and memory efficient stream processing, thanks to the very cool
+[Pipes](http://pipes.tinkerpop.com) library. 
+ * All processing is done in pure Java, so when it comes the usual Ruby expressiveness vs. speed problem, you can have your cake and eat it too. It's very fast!
+
 
 ## Questions or need help?
+
+This wiki is the main source of documentation for **developers** working with Pacer.
 
 [xnlogic] makes a graph database application framework built with Pacer technology.      
 If you think a graph database is appropriate for your problem space, the team at XN can provide you the help you need. The XN framework has extremely powerful data modelling capabilities, tight security and
