@@ -22,19 +22,25 @@ Pacer is graph traversal library.
 It defines traversals by chaining [Pipes](http://pipes.tinkerpop.com) together.
 
 <br />
+
 ![Diagram 1](img/PacerHome_img1.png)
-<br />
-
-Pacer introduces the notion of [[Routes]] to make it easier to work with chains of pipes.
 
 <br />
+
+Pacer introduces the notion of [Routes](Routes) to make it easier to work with chains of pipes.
+
+<br />
+
 ![Diagram 2](img/PacerHome_img2.png)
+
 <br />
 
 Pacer allows you to extend graph elements with arbitrary functionality.
 
 <br />
+
 ![Diagram 3](img/PacerHome_img3.png)
+
 <br />
 
 Pacer's flexible Extension model allows you to, effectively, extend the library with your own domain-specific language.
