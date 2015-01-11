@@ -35,7 +35,7 @@ user_vertex.friends.liked.posts.trending
 data_center.region('A').hard_drives.faulty
 
 # Number of traffic lights on your drive to the office
-home.directions_to('Queen & Spadina).traffic_lights.count
+home.directions_to('Queen & Spadina').traffic_lights.count
 ```
 
 ## Highlights
