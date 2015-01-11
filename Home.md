@@ -16,12 +16,41 @@ it's very fast!
 
 This wiki is the main source of documentation for **developers** working with Pacer.
 
-## Quick navigation
+## Pacer in 60 seconds
 
-| Overview           |  Development               |
-|--------------------|----------------------------|
-| [[Quick Start]]| [[Supported Graph Databases]] |
-| [[Fundamentals]]   | [[Contributing]]          |
+Pacer is graph traversal library.     
+It defines traversals by chaining [Pipes](http://pipes.tinkerpop.com) together.
+
+<br />
+![Diagram 1](img/PacerHome_img1.png)
+<br />
+
+Pacer introduces the notion of [[Routes]] to make it easier to work with chains of pipes.
+
+<br />
+![Diagram 2](img/PacerHome_img2.png)
+<br />
+
+Pacer allows you to extend graph elements with arbitrary functionality.
+
+<br />
+![Diagram 3](img/PacerHome_img3.png)
+<br />
+
+Pacer's flexible Extension model allows you to, effectively, extend the library with your own domain-specific language.
+
+```ruby
+# Your graph queries will start looking like this ...
+
+# Get trending posts that were liked by your friends
+user_vertex.friends.liked.posts.trending
+
+# Get all faulty hard-drive in some region of your data center.
+data_center.region('A').hard_drives.faulty
+
+# Count the number of traffic lights on your drive to the office
+home.directions_to('Queen & Spadina).count_traffic_lights
+```
 
 
 ## Questions or need help?
