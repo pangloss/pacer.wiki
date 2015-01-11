@@ -11,7 +11,7 @@ and [Dex](http://www.sparsity-technologies.com/dex), thanks to the
 
 ## Pacer in 60 seconds
 
-In order to provide efficient graph traversal, Pacer chains [Pipes](http://pipes.tinkerpop.com) together, and wraps them in a [Pacer Route](Routes).
+In order to provide efficient graph traversal, Pacer chains [Pipes](http://pipes.tinkerpop.com) together and wraps them in [Pacer Routes](Routes).
 
 ![Diagram 2](wiki/img/PacerHome_img2.png)
 
