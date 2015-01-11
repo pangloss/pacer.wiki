@@ -1,8 +1,8 @@
 Pacer is graph traversal library, written in [JRuby](http://jruby.org/).
 
  * Enables very expressive graph traversals.
- * Supports all of the major graph databases including [OrientDB](http://orientdb.com), [Neo4j](http://neo4j.org)
-and [Dex](http://www.sparsity-technologies.com/dex) thanks to the
+ * Supports all of the major graph databases, including [OrientDB](http://orientdb.com), [Neo4j](http://neo4j.org)
+and [Dex](http://www.sparsity-technologies.com/dex), thanks to the
 [Tinkerpop](http://tinkerpop.com) graphdb stack. 
  * Comes with a very convenient in-memory graph called [TinkerGraph](https://github.com/tinkerpop/blueprints/wiki/TinkerGraph).
  * Traverses the graphs using very fast and memory efficient stream processing. 
