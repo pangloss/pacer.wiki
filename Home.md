@@ -1,6 +1,6 @@
 Pacer is graph traversal library, written in [JRuby](http://jruby.org/).
 
- * Pacer defines traversals by chaining [Pipes](http://pipes.tinkerpop.com) together.
+Pacer defines traversals by chaining [Pipes](http://pipes.tinkerpop.com) together.
 
 <br />
 
@@ -8,7 +8,7 @@ Pacer is graph traversal library, written in [JRuby](http://jruby.org/).
 
 <br />
 
- * Pacer introduces the notion of [Routes](Routes) to make it easier to work with chains of pipes.
+[Pacer Routes](Routes) make it easier to work with chains of pipes.
 
 <br />
 
@@ -16,7 +16,7 @@ Pacer is graph traversal library, written in [JRuby](http://jruby.org/).
 
 <br />
 
- * Pacer allows you to extend graph elements with arbitrary functionality.
+[Pacer Extensions](Pacer-extensions) allows you to extend graph elements with arbitrary functionality.
 
 <br />
 
@@ -24,19 +24,18 @@ Pacer is graph traversal library, written in [JRuby](http://jruby.org/).
 
 <br />
 
- * Pacer's flexible Extension model allows you to, effectively, extend it with your own domain-specific language.
+
+Pacer allows you to extend it with your own domain-specific language, and get your graph queries will start looking like this ...
 
 ```ruby
-# Your graph queries will start looking like this ...
-
-# Get trending posts that were liked by your friends
+# Trending posts that were liked by your friends
 user_vertex.friends.liked.posts.trending
 
-# Get all faulty hard-drive in some region of your data center.
+# Faulty hard-drive in some region of your data center
 data_center.region('A').hard_drives.faulty
 
-# Count the number of traffic lights on your drive to the office
-home.directions_to('Queen & Spadina).count_traffic_lights
+# Number of traffic lights on your drive to the office
+home.directions_to('Queen & Spadina).traffic_lights.count
 ```
 
 ## Highlights
