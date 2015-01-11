@@ -1,7 +1,5 @@
 Pacer is graph traversal library, written in [JRuby](http://jruby.org/).
 
-## Highlights
-
  * Enables very expressive graph traversals.
  * Supports all of the major graph databases including [OrientDB](http://orientdb.com), [Neo4j](http://neo4j.org)
 and [Dex](http://www.sparsity-technologies.com/dex) thanks to the
@@ -11,6 +9,7 @@ and [Dex](http://www.sparsity-technologies.com/dex) thanks to the
  * All processing is done in pure Java, so when it comes the usual Ruby expressiveness vs. speed problem, you can have your cake and eat it too. It's very fast!
 
 
+## Pacer in 60 seconds
 
 In order to provide efficient graph traversal, Pacer chains [Pipes](http://pipes.tinkerpop.com) together, and wraps them in a [Pacer Route](Routes).
 
