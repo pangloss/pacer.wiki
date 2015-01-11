@@ -1,12 +1,6 @@
 Pacer is graph traversal library, written in [JRuby](http://jruby.org/).
 
-Pacer defines traversals by chaining [Pipes](http://pipes.tinkerpop.com) together.
-
-![Diagram 1](wiki/img/PacerHome_img1.png)
-
-<br />
-
-[Pacer Routes](Routes) make it easier to work with chains of pipes.
+Pacer defines traversals by chaining [Pipes](http://pipes.tinkerpop.com) together. [Pacer Routes](Routes) make it easier to work with these chains.
 
 ![Diagram 2](wiki/img/PacerHome_img2.png)
 
@@ -19,7 +13,7 @@ Pacer defines traversals by chaining [Pipes](http://pipes.tinkerpop.com) togethe
 <br />
 
 
-Pacer allows you to extend it with your own domain-specific language, and get your graph queries will start looking like this ...
+Use your own domain-specific language to get efficient graph queries that look like this ...
 
 ```ruby
 # Trending posts that were liked by your friends
