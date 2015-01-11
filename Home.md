@@ -1,5 +1,16 @@
 Pacer is graph traversal library, written in [JRuby](http://jruby.org/).
 
+## Highlights
+
+ * Enables very expressive graph traversals.
+ * Supports all of the major graph databases including [OrientDB](http://orientdb.com), [Neo4j](http://neo4j.org)
+and [Dex](http://www.sparsity-technologies.com/dex) thanks to the
+[Tinkerpop](http://tinkerpop.com) graphdb stack. 
+ * Comes with a very convenient in-memory graph called [TinkerGraph](https://github.com/tinkerpop/blueprints/wiki/TinkerGraph).
+ * Traverses the graphs using very fast and memory efficient stream processing. 
+ * All processing is done in pure Java, so when it comes the usual Ruby expressiveness vs. speed problem, you can have your cake and eat it too. It's very fast!
+
+
 
 In order to provide efficient graph traversal, Pacer chains [Pipes](http://pipes.tinkerpop.com) together, and wraps them in a [Pacer Route](Routes).
 
@@ -26,19 +37,6 @@ data_center.region('A').hard_drives.faulty
 # Number of traffic lights on your drive to the office
 home.directions_to('Queen & Spadina').traffic_lights.count
 ```
-
-## Highlights
-
- * Enables very expressive graph traversals.
- * Supports all of the major graph databases including [OrientDB](http://orientdb.com), [Neo4j](http://neo4j.org)
-and [Dex](http://www.sparsity-technologies.com/dex) thanks to the
-[Tinkerpop](http://tinkerpop.com) graphdb stack. 
- * Comes with a very convenient in-memory graph called [TinkerGraph](https://github.com/tinkerpop/blueprints/wiki/TinkerGraph) which is part of
-[Blueprints](http://blueprints.tinkerpop.com).
- * Traverses the graphs using very fast and memory efficient stream processing, thanks to the very cool
-[Pipes](http://pipes.tinkerpop.com) library. 
- * All processing is done in pure Java, so when it comes the usual Ruby expressiveness vs. speed problem, you can have your cake and eat it too. It's very fast!
-
 
 ## Questions or need help?
 
