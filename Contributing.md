@@ -29,7 +29,7 @@ In order to run the test suite on your local changes, use the following command:
 bundle exec autotest
 ```
 
-
+__Important:__ You must run `rake build` once, before you can start running the autotest.
 
 ## Plugins
 
