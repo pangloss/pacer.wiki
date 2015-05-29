@@ -181,10 +181,8 @@ Usage:
 
 - `where("age = 27")`
 - `where("age = :age", age: 27)` always use this with user input to avoid [injection attacks].
-
-> Despite being save from arbitrary code execution or direct modification, a malicious user could still theoretically inject a where statement to
-> bypass your security. For instance: `where("user_id == '#{ user_id }'")` could be given the input `' or user_name == 'admin` which would produce the
-> statement `where("user_id == '' or user_name == 'admin'")`. Using `where("user_id == :id", id: user_id)` eliminates that risk.
+- `where("age")`
+- `where("not age")`
 
 [injection attacks]: http://pic.dhe.ibm.com/infocenter/sprotect/v2r8m0/index.jsp?topic=%2Fcom.ibm.ips.doc%2Fconcepts%2Fwap_injection_attacks.htm
 
