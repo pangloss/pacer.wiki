@@ -399,7 +399,7 @@ Example:
 level1.as(:level1).out.out.uniq_in_section(:level1)
 ```
 
-### Getting the collection of the elements in each section
+### Collections of the elements in each section with `gather_section`
 
 Sometimes you need to do a job where you are working with the items related to an element via a complex traversal. To do that for a single element is a simple matter of executing a regular route off of that element. When you want to do that for each item in a large collection, you don't want to incur the overhead of rebuilding that route inside a loop. That's where `gather_section` and its related utilities comes in.
 
@@ -427,7 +427,7 @@ To make this even more useful, there are 2 helper methods:
 
   ```ruby
   {<customer 1> => [<product 11>, <product 12>, <product 11>],
-    <customer 2> => [<product 12>, <product 12>]}
+   <customer 2> => [<product 12>, <product 12>]}
   ```
 
 * `to_ids_hash` executes the route and returns the data as a hash of customer vertex ids to product vertex ids:
@@ -438,7 +438,7 @@ To make this even more useful, there are 2 helper methods:
 
   ```ruby
   {"1" => ["11", "12", "11"],
-    "2" => ["12", "12"]}
+   "2" => ["12", "12"]}
   ```
 
 ## Looping Through Repeating Graph Structures
